@@ -4,7 +4,7 @@ This Wiki is dedicated to providing a comprehensive guide to Docker, containeriz
 
 ## Table of Contents
 - [What is Docker?](https://github.com/jar285/UFO-JA373/wiki/What-is-Docker%3F#what-is-docker)
-- [Key Concepts](#key-concepts)
+- [Key Concepts](https://github.com/jar285/UFO-JA373/wiki/Key-Concepts)
 - [Containerization vs. Virtualization](#containerization-vs-virtualization)
 - [Kubernetes vs. Docker](#kubernetes-vs-docker)
 - [Scaling Strategies](#scaling-strategies)
