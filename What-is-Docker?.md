@@ -1,0 +1,6 @@
+## What is Docker?
+
+**Docker** is an open-source platform that allows developers to automate the deployment, scaling, and management of applications in lightweight, portable containers. Docker containers package an application and its dependencies, making it easy to move from one environment to another without compatibility issues. Simply put, Docker ******helps ensure that an application will run the same way, regardless of where it's deployed******.
+
+
+Furthermore, think of ******Docker containers****** like a shipping container for goods. Just as a shipping container can contain all sorts of items (furniture, books, bicycles) and can be shipped globally without worrying about the contents inside, Docker containers encapsulate everything an application needs to run. This means you don't have to worry about the environment where the application runs because the container keeps it consistent across different environments, making development, testing, and deployment much more predictable and easy to manage.
