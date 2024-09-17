@@ -12,7 +12,7 @@ This Wiki is dedicated to providing a comprehensive guide to Docker, containeriz
 - [The Twelve-Factor App](#The-Twelve-Factor-App)
 - [Software Packaging](#software-packaging)
 - [History of Virtualization](#history-of-virtualization)
-- [Additional Resources](#additional-resources)
+- [Resources](#additional-resources)
 
 ## Purpose of the Wiki
 This Wiki aims to simplify complex topics related to Docker, containerization, and modern software deployment methods. It serves as a reference for students, developers, and IT professionals seeking clear explanations and practical guidance.
