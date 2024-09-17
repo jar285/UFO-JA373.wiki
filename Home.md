@@ -9,7 +9,7 @@ This Wiki is dedicated to providing a comprehensive guide to Docker, containeriz
 - [Kubernetes vs. Docker ](https://github.com/jar285/UFO-JA373/wiki/Difference-between-Kubernetes-and-Docker)
 - [Scaling Strategies](https://github.com/jar285/UFO-JA373/wiki/Scaling-Strategies)
 - [Orchestration and Container Management](#orchestration-and-container-management)
-- [Graphical User Interface (GUI)](#graphical-user-interface-gui)
+- [The Twelve-Factor App](#The-Twelve-Factor-App)
 - [Software Packaging](#software-packaging)
 - [History of Virtualization](#history-of-virtualization)
 - [Glossary](#glossary)
