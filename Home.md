@@ -12,7 +12,6 @@ This Wiki is dedicated to providing a comprehensive guide to Docker, containeriz
 - [The Twelve-Factor App](#The-Twelve-Factor-App)
 - [Software Packaging](#software-packaging)
 - [History of Virtualization](#history-of-virtualization)
-- [Glossary](#glossary)
 - [Additional Resources](#additional-resources)
 
 ## Purpose of the Wiki
