@@ -12,7 +12,7 @@ This Wiki is dedicated to providing a comprehensive guide to Docker, containeriz
 - [The Twelve-Factor App](https://github.com/jar285/UFO-JA373/wiki/The-Twelve%E2%80%90Factor-App)
 - [Software packaging](https://github.com/jar285/UFO-JA373/wiki/Software-Packaging)
 - [History of Virtualization](https://github.com/jar285/UFO-JA373/wiki/History-of-Virtualization)
-- [Resources](#additional-resources)
+- [Resources](https://github.com/jar285/UFO-JA373/blob/main/Sources%20of%20information.md)
 
 ## Purpose of the Wiki
 This Wiki aims to simplify complex topics related to Docker, containerization, and modern software deployment methods. It serves as a reference for students, developers, and IT professionals seeking clear explanations and practical guidance.
